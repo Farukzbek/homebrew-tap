@@ -1,6 +1,6 @@
 cask "mate-notch" do
-  version "1.0.22"
-  sha256 "5527ed503322a297960dfdf176f4400fa1d0d2f9392243394c25f1de5ac56493"
+  version "1.0.23"
+  sha256 "419048aba9798c19fa087e48a1dbd63c93290b06d33f3ec15dfe1c840a1deb4c"
 
   url "https://github.com/Farukzbek/Mate-Notch/releases/download/v#{version}/Mate-Notch.dmg"
   name "Mate Notch"
